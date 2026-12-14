@@ -1,0 +1,6 @@
+{
+  "name": "acme-billing-api",
+  "version": "0.3.0",
+  "private": true,
+  "scripts": { "start": "node src/server.js", "test": "node --test test/" }
+}
