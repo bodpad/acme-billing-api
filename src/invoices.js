@@ -17,4 +17,8 @@ function getInvoice(id) {
   return invoices.get(id);
 }
 
-module.exports = { createInvoice, getInvoice };
+function listInvoices(customerId) {
+  return [...invoices.values()].filter(i => i.customerId == customerId).sort((a, b) => a.createdAt < b.createdAt);
+}
+
+module.exports = { createInvoice, getInvoice, listInvoices };
